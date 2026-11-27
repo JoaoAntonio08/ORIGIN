@@ -92,8 +92,17 @@ Se o jogo fechar sozinho, anexe o arquivo de log:
 %USERPROFILE%\AppData\LocalLow\Kairos Interactive\ORIGIN\Player.log
 ```
 
+## Direitos
+
+ORIGIN · Breath of Light é uma obra da Kairós Interactive. Todos os direitos reservados.
+
+Você pode baixar e jogar as versões publicadas em Releases, ver os arquivos deste repositório e
+mandar sugestões e melhorias por Issues ou Pull Requests. Usar, copiar, redistribuir ou vender o
+jogo ou qualquer parte dele (nome, personagens, arte, música, vídeos) não é permitido sem
+autorização. Os termos completos estão em [LICENSE](LICENSE).
+
 ---
 
 <div align="center">
-<sub>© 2026 Kairos Interactive · Todos os direitos reservados</sub>
+<sub>© 2026 Kairós Interactive · Todos os direitos reservados</sub>
 </div>
